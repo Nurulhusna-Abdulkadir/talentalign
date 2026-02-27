@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # TalentAlign (Uiii)
+=======
+# TalentAlign
+>>>>>>> 0ad5f45 (Update README)
 
 ## Project Overview
 
@@ -82,32 +86,7 @@ TalentAlign addresses this problem using AI-driven analysis.
 
 ### System Architecture Diagram
 
- End User(Student / Recruiter / HR)
-                ↓
-         Flutter Web App        
-         - UI Layer            
-         - PDF Upload                 
-         - Form Validation            
-
-                ↓ (HTTP Request)
-┌──────────────────────────────┐
-│ AIService (Dart Layer)       │
-│ - Builds Prompt              │
-│ - Sends API Request          │
-│ - Parses JSON                │
-└───────────────┬──────────────┘
-                ↓
-┌──────────────────────────────┐
-│ Google Gemini API            │
-│ - NLP Processing             │
-│ - Skill Matching             │
-│ - Reasoning Engine           │
-└───────────────┬──────────────┘
-                ↓
-┌──────────────────────────────┐
-│ Structured JSON Response     │
-│ Returned to Flutter UI       │
-└──────────────────────────────┘
+![System Architecture Diagram](System_architecture_ss.png)
 
 # Technologies Used
 
