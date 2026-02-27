@@ -82,17 +82,13 @@ TalentAlign addresses this problem using AI-driven analysis.
 
 ### System Architecture Diagram
 
-┌──────────────────────────────┐
-│ End User                     │
-│ (Student / Recruiter / HR)   │
-└───────────────┬──────────────┘
+ End User(Student / Recruiter / HR)
                 ↓
-┌──────────────────────────────┐
-│ Flutter Web App              │
-│ - UI Layer                   │
-│ - PDF Upload                 │
-│ - Form Validation            │
-└───────────────┬──────────────┘
+         Flutter Web App        
+         - UI Layer            
+         - PDF Upload                 
+         - Form Validation            
+
                 ↓ (HTTP Request)
 ┌──────────────────────────────┐
 │ AIService (Dart Layer)       │
